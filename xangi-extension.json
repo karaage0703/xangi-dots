@@ -2,6 +2,7 @@
   "schemaVersion": 2,
   "id": "xangi-dots",
   "displayName": "xangi-dots",
+  "icon": "assets/icon.svg",
   "description": "Dotsとxangiの間で依頼を受け渡し、結果と通知の状態を保存します。",
   "permissions": [
     "workspaceの.xangi-dotsに依頼・結果・接続秘密を保存",
@@ -9,7 +10,7 @@
     "OpenAI/ChatGPTの検証済みHTTPS宛先へイベント送信",
     "設定したxangi CLIで依頼元へ結果通知、固定受付先へDots起点の依頼通知"
   ],
-  "version": "0.1.2",
+  "version": "0.1.3",
   "entrypoint": "scripts/xangi-dots",
   "runtime": {
     "kind": "managed-http"

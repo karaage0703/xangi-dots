@@ -2,6 +2,10 @@
 
 [xangi](https://github.com/karaage0703/xangi)と[Dots](https://learn.chatgpt.com/docs/dots)の間で、依頼・回答・ファイルをやり取りする拡張です。
 
+<p>
+  <img src="docs/images/xangi-dots-cover.png" width="640" alt="会話とファイルの双方向のやり取りを表すイラスト">
+</p>
+
 ```text
 xangi → Dots → 回答と成果物 → 元の会話
 Dots → xangi → 回答と成果物 → Dots
